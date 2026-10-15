@@ -56,15 +56,18 @@ El endurecimiento de la seguridad, la segmentación avanzada de redes, el despli
 ## Fase: Implementación inicial del Gateway
 
 La infraestructura ha pasado de diseño a implementación. Nginx está
-instalado y habilitado en el Gateway, con HTTPS y redirección HTTP probados
-localmente. Este avance no significa que el Gateway esté desplegado y
-operativo como reverse proxy: el backend del portafolio y varios componentes
-de acceso, seguridad y monitorización siguen pendientes. El detalle de las
-pruebas y sus límites está en [desplieque.md](desplieque.md).
+ instalado y habilitado en el Gateway, con HTTPS y redirección HTTP probados
+ localmente y ya es accesible desde la LAN. Para completar el acceso por nombre
+ interno, queda configurar la resolución de `gateway.home.arpa` hacia
+ `192.168.0.121`. El Gateway aún no está desplegado como reverse proxy operativo:
+ el backend del portafolio y varios componentes de acceso, seguridad y
+ monitorización siguen pendientes. El detalle de las pruebas y sus límites está
+ en [desplieque.md](desplieque.md).
 
 - Arquitectura inicial y asignación de recursos documentadas.
 - Diagramas C4 de nivel 2 y nivel 3 desarrollados.
-- Nginx y HTTPS configurados y verificados localmente en el Gateway.
-- Pendientes: revisar y probar `nftables`, instalar Node Exporter y
-        Cloudflare Tunnel, distribuir la CA raíz y validar el acceso desde otro
-        equipo de la LAN.
+- Nginx y HTTPS configurados; acceso desde otro equipo de la LAN confirmado.
+- Pendiente: resolver `gateway.home.arpa` en los clientes de la LAN.
+- También pendientes: revisar y probar `nftables`, instalar Node Exporter y
+        Cloudflare Tunnel, y distribuir la CA raíz a los clientes que deban
+        confiar en el certificado.

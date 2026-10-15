@@ -83,16 +83,18 @@ La configuración actual de acceso incluye:
 Se comprobó que la clave pública del certificado corresponde a la derivada
 de la clave privada. Las pruebas locales obtuvieron `200 OK` por HTTPS al
 proporcionar explícitamente el certificado intermedio a `curl`, y `301` por
-HTTP. Esto confirma el funcionamiento local de Nginx, TLS y la redirección;
-no demuestra que los clientes confíen automáticamente en la CA ni que el
-acceso desde otro equipo de la LAN funcione.
+HTTP. Esto confirma el funcionamiento local de Nginx, TLS y la redirección.
+También se confirmó el acceso a Nginx desde otro equipo de la LAN mediante la
+dirección IP. El acceso mediante `gateway.home.arpa` sigue pendiente porque ese
+registro no está disponible en el DNS usado por los clientes.
 
 El Gateway todavía no está desplegado como reverse proxy operativo: el
 backend del portafolio no está disponible y aún no se han configurado
 Cloudflare Tunnel ni Node Exporter. También quedan pendientes la revisión
 efectiva de `nftables`, la distribución de la CA raíz a los clientes que
-deban confiar en estos servicios y las pruebas de DNS, conectividad,
-certificado y puertos desde otro equipo de la LAN.
+deban confiar en estos servicios y la configuración de resolución DNS para
+`gateway.home.arpa`. La resolución del nombre y la confianza en la CA deberán
+validarse por separado desde un cliente de la LAN.
 
 
 ### Portafolio
@@ -109,5 +111,5 @@ paginas web que se desplegaran
 | Almacenamiento | 8 GB |
 | Interfaz | eth0 |
 | Bridge | vmbr0 |
-| IP | 192.168.0.121/24 |
+| IP | 192.168.0.122/24 |
 | Gateway | 192.168.0.1 |
