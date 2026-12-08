@@ -30,7 +30,7 @@ La pasarela se encarga de recibir el tráfico proveniente de Cloudflare y enruta
 ### Sistema externo de CLoudFlare Tunnels
 Este permitira exponer las paginas alojadas dentro de la maquina a la red sin tener que realizar configuraciones extra al router como aperturas de puertos, asi como una capa extra de seguridad y a su vez, siendo esta la que percibira la mayor cantidad de trabajo a la hora de querer acceder a los recursos web que se alojaran
 ### LXC Gateway:
-Este se encargara de funcionar como intermedio entre el exterior y el servicio que la maquina estara alojando, este se encargara de hacer la conexion con el CLoudFlare tunnel y de distribuir el trafico sin sobrecargar el servicio, adicionalmente, en este estaran las reglas y protocolos de firewall para tener control total del tipo de trafico que este XLC dispondra.
+Este se encargara de funcionar como intermedio entre el exterior y el servicio que la maquina estara alojando, este se encargara de hacer la conexion con el CLoudFlare tunnel y de distribuir el trafico sin sobrecargar el servicio, adicionalmente, en este estaran las reglas y protocolos de firewall para tener control total del tipo de trafico que este LXC dispondra.
 Arquitectura LXC Gateway en C4 nivel 3:
 
 ```text

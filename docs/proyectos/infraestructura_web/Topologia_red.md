@@ -1,6 +1,4 @@
-Sí bro. Manteniendo **exactamente el estilo que estás usando en `topologia-red.md`**, yo lo dejaría así. Además corregí algunas cosas de redacción para que quede más profesional sin cambiar tu forma de documentarlo.
 
-````markdown
 # TOPOLOGIA DE RED
 
 # Diseño físico actual (05-08-2026)

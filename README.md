@@ -26,8 +26,8 @@ o Practicas de pentesting (DockerLabs)
 
 ## HERRAMIENTAS TECNOLOGICAS A UTILIZAR
  Proxmox VE
- XLC de proxmox
- Bistros linux (Debian, fedora, ubuntu server, kali linux)
+ LXC de proxmox
+ Sistems Operativos de base linux (Debian, fedora, ubuntu server, kali linux)
  Docker
  Nginx Proxy Manager
  CloudFlare
